@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2 Years of Us ♥</title>
+  <meta name="description" content="Celebrating 2 beautiful years together">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-gradient"></div>
+  <canvas class="hearts-canvas" id="hearts-canvas"></canvas>
+
+  <!-- Background Music -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="music/perfect1.mp3" type="audio/mpeg">
+    <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-piano-561.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-btn" id="music-btn" title="Play music" aria-label="Toggle background music">&#9835;</button>
+  <div class="music-hint" id="music-hint">Tap anywhere to play our song ♪</div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-badge">&#10084; May 20, 2024 — May 20, 2026</div>
+    <h1>
+      2 Years
+      <span>of loving you</span>
+    </h1>
+    <p class="hero-date">Happy 2nd Anniversary, my love</p>
+    <div class="scroll-indicator">
+      <span>Our Story</span>
+      <div class="arrow"></div>
+    </div>
+  </header>
+
+  <!-- Love Letter -->
+  <section id="letter" class="reveal">
+    <p class="section-label">A letter for you</p>
+    <h2 class="section-title">My Dearest Love</h2>
+    <div class="letter-card">
+      <p>
+        Two years ago, my world changed in the most beautiful way — the day I found you.
+        Every laugh we've shared, every quiet moment, every adventure side by side has woven
+        together into the most precious chapter of my life.
+      </p>
+      <p style="margin-top: 1.2rem;">
+        You are my best friend, my calm in the storm, and the reason I believe in forever.
+        Thank you for choosing me, for standing by me, and for making every ordinary day
+        feel extraordinary. Here's to us — to the love we've built and the infinite
+        tomorrows waiting for us.
+      </p>
+      <p class="signature">Forever yours ♥</p>
+    </div>
+  </section>
+
+  <!-- Photo Slider -->
+  <section id="memories" class="slider-section reveal">
+    <p class="section-label">Our memories</p>
+    <h2 class="section-title">Every Moment With You</h2>
+
+    <div class="slider-wrapper">
+      <div class="slider-track" id="slider-track"></div>
+      <button class="slider-btn prev" id="btn-prev" aria-label="Previous photo">&#10094;</button>
+      <button class="slider-btn next" id="btn-next" aria-label="Next photo">&#10095;</button>
+    </div>
+
+    <div class="slider-dots" id="slider-dots"></div>
+    <p class="slide-counter" id="slide-counter">1 / 27</p>
+  </section>
+
+  <!-- Time Together Counter -->
+  <section id="counter" class="reveal">
+    <p class="section-label">Time together</p>
+    <h2 class="section-title">Every Second Counts</h2>
+    <div class="counter-grid">
+      <div class="counter-box">
+        <div class="number" id="days">0</div>
+        <div class="label">Days</div>
+      </div>
+      <div class="counter-box">
+        <div class="number" id="hours">00</div>
+        <div class="label">Hours</div>
+      </div>
+      <div class="counter-box">
+        <div class="number" id="minutes">00</div>
+        <div class="label">Minutes</div>
+      </div>
+      <div class="counter-box">
+        <div class="number" id="seconds">00</div>
+        <div class="label">Seconds</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="journey" class="reveal">
+    <p class="section-label">Our journey</p>
+    <h2 class="section-title">Two Years of Us</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>May 20, 2024</h3>
+        <p>The day our story began. One hello changed everything.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>First Adventures</h3>
+        <p>Exploring the world together, creating memories that still make us smile.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Late Nights & Early Mornings</h3>
+        <p>Conversations that never ended, laughter that echoed through the night.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Growing Stronger</h3>
+        <p>Through every season, our love only grew deeper and more beautiful.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>May 20, 2026 — Today</h3>
+        <p>Two years of us. And this is just the beginning of forever.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <span class="big-heart">&#10084;</span>
+    <p>I love you more than words can say</p>
+    <p class="year">2 YEARS &amp; COUNTING</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
